@@ -1,4 +1,4 @@
-### Class description :
+## Class description :
 
 The library provides the class `Clock`, importable from `Clock.hpp`, for high precision timing.
 
@@ -9,7 +9,7 @@ There are no public class members.
 You can use the `getElapsed` method to retrieve a [`Time`](https://github.com/DiggerDwarf/window/wiki/Time) object representing the time since the clock was started.\
 You can also use `restart` to, well, restart the clock. This also returns a `Time` object.
 
-### Short example code :
+## Short example code :
 
 ```c++
 #include <sw/Clock.hpp>

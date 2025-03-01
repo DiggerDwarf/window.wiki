@@ -1,4 +1,4 @@
-### Class description :
+## Class description :
 
 The library contains a `Time` class, importable from `Clock.hpp`.
 
@@ -13,7 +13,7 @@ You can get back the numeric value of a `Time` object by using the methods `asSe
 
 `Time` objects are mostly used by [`Clock`](https://github.com/DiggerDwarf/window/wiki/Clock) objects.
 
-### Short example code :
+## Short example code :
 
 ```c++
 #include <sw/Clock.hpp>

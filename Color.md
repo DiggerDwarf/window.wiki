@@ -1,4 +1,4 @@
-### Class description :
+## Class description :
 
 The library contains a color class, importable from `Color.hpp`.
 
@@ -18,7 +18,7 @@ No printing methods are defined.
 
 Class constants for basic have been defined. Those colors are black, white, red, green, blue, yellow, magenta, cyan, and transparent.
 
-### Short example code :
+## Short example code :
 
 ```c++
 #include <sw/Color.hpp>

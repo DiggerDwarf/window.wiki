@@ -6,7 +6,7 @@ Every page should more or less follow this pattern :
 
 ---
 
-### Class Description
+## Class Description
 
 Class name and include file
 
@@ -20,7 +20,7 @@ Methods
 
 Class static members and functions
 
-### Short example code :
+## Short example code :
 
 ```c++
 #include <sw/something>

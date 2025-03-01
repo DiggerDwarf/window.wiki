@@ -1,4 +1,4 @@
-### Class description :
+## Class description :
 
 The library contains three vector class templates, importable from `Vector.hpp`.
 
@@ -18,7 +18,7 @@ Scalar multiplication and divison have also been defined.
 
 You can define `sw_Vector_io` beforehand to get functions to insert Vectors in out streams.
 
-### Short example code :
+## Short example code :
 
 ```c++
 #define sw_Vector_io
