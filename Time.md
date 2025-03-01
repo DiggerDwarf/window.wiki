@@ -11,7 +11,7 @@ Addition and substraction have been defined.
 
 You can get back the numeric value of a `Time` object by using the methods `asSeconds` and `asMicroseconds`.
 
-`Time` objects are mostly used by [`Clock`](Clock.md) objects.
+`Time` objects are mostly used by [`Clock`](https://github.com/DiggerDwarf/window/wiki/Clock) objects.
 
 ### Short example code :
 

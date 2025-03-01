@@ -6,8 +6,8 @@ The only constructor is the default one, which starts the clock.
 
 There are no public class members.
 
-You can use the `getElapsed` method to retrieve a [`Time`](Time.md) object representing the time since the clock was started.\
-You can also use `restart` to, well, restart the clock. This also returns a [`Time`](Time.md) object.
+You can use the `getElapsed` method to retrieve a [`Time`](https://github.com/DiggerDwarf/window/wiki/Time) object representing the time since the clock was started.\
+You can also use `restart` to, well, restart the clock. This also returns a `Time` object.
 
 ### Short example code :
 
