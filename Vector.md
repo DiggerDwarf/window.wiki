@@ -13,7 +13,8 @@ The last constructor specifies all values manually.
 
 You can also static cast from one component type to an other directly, allowing implicit conversions.
 
-Addition, substraction, multiplication and division have been defined component-wise.
+Addition, substraction, multiplication and division among vectors have been defined component-wise.\
+Scalar multiplication and divison have also been defined.
 
 You can define `sw_Vector_io` beforehand to get functions to insert Vectors in out streams.
 
