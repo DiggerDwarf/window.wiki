@@ -37,6 +37,8 @@ This type is only to be used to retrieve event from a [`Window`](https://github.
 
 ## Short example code :
 
+Here is an example of how you would write an event loop and retrieve the data :
+
 ```c++
 // We need the window for this demo and Window.hpp includes Event.hpp anyways
 #define sw_Vector_io
