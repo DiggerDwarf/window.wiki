@@ -1,4 +1,4 @@
-# Documentation of the Vector classes
+### Class description :
 
 The library contains three vector class templates, importable from `Vector.hpp`.
 

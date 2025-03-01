@@ -1,4 +1,4 @@
-# Documentation of the Clock class
+### Class description :
 
 The library provides the class `Clock`, importable from `Clock.hpp`, for high precision timing.
 

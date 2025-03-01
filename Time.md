@@ -1,4 +1,4 @@
-# Documentation or the Time class
+### Class description :
 
 The library contains a `Time` class, importable from `Clock.hpp`.
 

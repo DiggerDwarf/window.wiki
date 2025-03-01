@@ -1,4 +1,4 @@
-# Documentation or the Color class
+### Class description :
 
 The library contains a color class, importable from `Color.hpp`.
 
